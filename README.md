@@ -23,6 +23,12 @@ Aplicación e-commerce desarrollada con **React, TypeScript y Vite**.
 - Tipado estricto con TypeScript para componentes y datos del catálogo.
 - Diseño adaptativo styled con CSS / Tailwind.
 
+### 🔥 [Calorie Tracker - Contador de Calorías](https://pabloramirezcasas.github.io/calorie-tracker/) | [Repositorio](https://github.com/PabloRamirezCasas/calorie-tracker)
+Aplicación web para el registro de comidas y ejercicios con cálculo de balance calórico, desarrollada con **React, TypeScript, Tailwind CSS y Vite**.
+- Gestión centralizada del estado (`activities` y `activeId`) mediante `useReducer` y acciones tipadas.
+- CRUD completo de actividades con edición en formulario, eliminación, persistencia en `localStorage` y reinicio global condicional.
+- Resumen de calorías consumidas, quemadas y diferencia neta optimizado con `useMemo`, `.reduce()` y componentes reutilizables.
+
 ---
 
 ## 📘 Formación y Certificaciones
