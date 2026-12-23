@@ -24,14 +24,6 @@ Aplicación web de gestión de presupuesto y gastos desarrollada con **React 19,
 - CRUD de gastos con creación, edición y eliminación, incluyendo validaciones para evitar superar el presupuesto disponible.
 - Panel de métricas y gráfica circular para visualizar el presupuesto, los gastos y el saldo restante, con filtrado por categorías.
 - Persistencia de datos en `localStorage` y optimización de cálculos derivados mediante `useMemo`.
-  
-### 🎸 [GuitarLA - Tienda de Guitarras](https://pabloramirezcasas.github.io/guitarla-TS/) | [Repositorio](https://github.com/PabloRamirezCasas/guitarla-TS)
-
-Aplicación e-commerce desarrollada con **React, TypeScript y Vite**.
-
-- Gestión de estado del carrito de compras con persistencia en `localStorage`.
-- Tipado estricto con TypeScript para componentes y datos del catálogo.
-- Diseño adaptativo con CSS / Tailwind.
 
 ### 🔥 [Calorie Tracker - Contador de Calorías](https://pabloramirezcasas.github.io/calorie-tracker/) | [Repositorio](https://github.com/PabloRamirezCasas/calorie-tracker)
 
@@ -41,7 +33,13 @@ Aplicación web para el registro de comidas y ejercicios con cálculo de balance
 - CRUD completo de actividades con edición en formulario, eliminación, persistencia en `localStorage` y reinicio global condicional.
 - Resumen de calorías consumidas, quemadas y diferencia neta optimizado con `useMemo`, `.reduce()` y componentes reutilizables.
 
+### 🎸 [GuitarLA - Tienda de Guitarras](https://pabloramirezcasas.github.io/guitarla-TS/) | [Repositorio](https://github.com/PabloRamirezCasas/guitarla-TS)
 
+Aplicación e-commerce desarrollada con **React, TypeScript y Vite**.
+
+- Gestión de estado del carrito de compras con persistencia en `localStorage`.
+- Tipado estricto con TypeScript para componentes y datos del catálogo.
+- Diseño adaptativo con CSS / Tailwind.
 
 ---
 
